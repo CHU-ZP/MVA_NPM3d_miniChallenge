@@ -16,7 +16,7 @@ This repository contains a PyTorch implementation for 3D Semantic Segmentation o
 
 1.  Clone the repository:
     ```bash
-    git clone <your-repo-url>
+    git clone https://github.com/CHU-ZP/MVA_NPM3d_miniChallenge.git
     cd Benchmark_MVA
     ```
 
