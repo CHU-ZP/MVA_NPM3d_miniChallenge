@@ -1,0 +1,24 @@
+# Data & Checkpoints
+training/
+checkpoints/
+logs/
+predictions/
+mod/
+kernels/
+
+# Temp files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Workspace settings
+.vscode/
+
+# Local Python Environment
+*.egg-info/
+
+# Output
+*.ply
+!test/
+!training/
