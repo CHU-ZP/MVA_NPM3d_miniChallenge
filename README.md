@@ -2,6 +2,14 @@
 
 This repository contains a PyTorch implementation for 3D Semantic Segmentation on the Mini-Challenge dataset (NPM3D). It provides a complete pipeline for training and testing deep learning models on large-scale point clouds.
 
+## 📓 Google Colab Notebook
+
+Run the full pipeline (training + inference) directly in your browser — no local setup required:
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://drive.google.com/file/d/17bCG-QroBAg3h9OquhoPUtIbgiN3fQnQ/view?usp=sharing)
+
+> **Note:** Upload your `.ply` data files when prompted in Section 2 of the notebook.
+
 ## 🚀 Supported Models
 
 1.  **PointNet** (Baseline): A pioneer deep learning network for 3D point clouds.
